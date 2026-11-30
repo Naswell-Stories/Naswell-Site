@@ -11,24 +11,24 @@ description: "Bilingual coaching sessions for adults navigating post-COVID life"
 
 [📱 Book Your First Session via WhatsApp](https://wa.me/971525704399?text=Hi%2C%20I%27d%20like%20to%20book%20a%20coaching%20session)
 
-[💳 Pay for a Half-Hour Session via PayPal](https://www.paypal.com/ncp/payment/THCQJQFJP8UTC)
+[💳 Pay for a One-Hour Session via PayPal](https://www.paypal.com/ncp/payment/5P45YEWUGADP2)
 
-*(100 AED, ~$27 USD via PayPal)*
+*($90 USD via PayPal)*
 
-[💳 Pay for a One-Hour Session via PayPal](https://www.paypal.com/ncp/payment/TUNATVC7K9X7G)
+[💳 Pay for a Half-Hour Session via PayPal](https://www.paypal.com/ncp/payment/TFLMJZ94F8SL8)
 
-*(200 AED, ~$54 USD via PayPal)*
+*($45 USD via PayPal)*
 
-[💳 Pay for the 3-Session Package via PayPal](https://www.paypal.com/ncp/payment/X8LVJ3ZG6VM48)
+[💳 Pay for the 4-Session Package via PayPal](https://www.paypal.com/ncp/payment/FLBHU7XWWYRUS)
 
-*(500 AED, ~$136 USD via PayPal — 3× one-hour sessions)*
+*($320 USD via PayPal — 4× one-hour sessions, $80 each)*
 
-[💳 Pay for the 4-Session Package via PayPal](https://www.paypal.com/ncp/payment/EXUCNJ6WHBWKL)
+[💳 Pay for the Semester Program via PayPal](https://www.paypal.com/ncp/payment/VFAKXD7FNFQ9W)
 
-*(750 AED, ~$204 USD via PayPal — 4× one-hour sessions)*
+*($600 USD via PayPal — 8× one-hour sessions over 10–12 weeks, $75 each)*
 
 - Bilingual Support (Arabic/English)
-- WhatsApp Support Between Sessions
+- WhatsApp Support Between Sessions (included with packages)
 - The Storytelling Method
 
 **Booking directly here is the most affordable option** — other coaching platforms add service fees that increase the total cost.
@@ -40,3 +40,4 @@ description: "Bilingual coaching sessions for adults navigating post-COVID life"
 **Extensive Coaching** — for those who want ongoing, intensive support beyond a single package. Frequency and pricing are tailored case-by-case, so let's talk first.
 
 [💬 Let's Discuss Your Needs](https://wa.me/971525704399?text=Hi%20Nasir%2C%20I%27m%20interested%20in%20Extensive%20Coaching.%20I%27d%20like%20to%20discuss%20what%20I%20need%20and%20pricing.)
+
