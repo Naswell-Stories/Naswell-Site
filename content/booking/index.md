@@ -11,19 +11,19 @@ description: "Bilingual coaching sessions for adults navigating post-COVID life"
 
 [📱 Book Your First Session via WhatsApp](https://wa.me/971525704399?text=Hi%2C%20I%27d%20like%20to%20book%20a%20coaching%20session)
 
-[💳 Pay for a One-Hour Session via PayPal](https://www.paypal.com/ncp/payment/5P45YEWUGADP2)
-
-*($90 USD via PayPal)*
-
-[💳 Pay for a Half-Hour Session via PayPal](https://www.paypal.com/ncp/payment/TFLMJZ94F8SL8)
+[💳 Buy a Half-Hour Session via PayPal](https://www.paypal.com/ncp/payment/TFLMJZ94F8SL8)
 
 *($45 USD via PayPal)*
 
-[💳 Pay for the 4-Session Package via PayPal](https://www.paypal.com/ncp/payment/FLBHU7XWWYRUS)
+[💳 Buy a One-Hour Session via PayPal](https://www.paypal.com/ncp/payment/5P45YEWUGADP2)
+
+*($90 USD via PayPal)*
+
+[💳 Buy the 4-Session Package via PayPal](https://www.paypal.com/ncp/payment/FLBHU7XWWYRUS)
 
 *($320 USD via PayPal — 4× one-hour sessions, $80 each)*
 
-[💳 Pay for the Semester Program via PayPal](https://www.paypal.com/ncp/payment/VFAKXD7FNFQ9W)
+[💳 Buy the Semester Program via PayPal](https://www.paypal.com/ncp/payment/VFAKXD7FNFQ9W)
 
 *($600 USD via PayPal — 8× one-hour sessions over 10–12 weeks, $75 each)*
 

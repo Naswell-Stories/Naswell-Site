@@ -11,19 +11,19 @@ description: "جلسات تدريب ثنائية اللغة للبالغين ا�
 
 [📱 احجز جلستك الأولى عبر الواتساب](https://wa.me/971525704399?text=مرحباً%2C%20أود%20حجز%20جلسة%20تدريب)
 
-[💳 ادفع لجلسة ساعة كاملة عبر باي بال](https://www.paypal.com/ncp/payment/5P45YEWUGADP2)
-
-*(90 دولارًا أمريكيًا عبر باي بال)*
-
-[💳 ادفع لجلسة نصف ساعة عبر باي بال](https://www.paypal.com/ncp/payment/TFLMJZ94F8SL8)
+[💳 اشترِ جلسة نصف ساعة عبر باي بال](https://www.paypal.com/ncp/payment/TFLMJZ94F8SL8)
 
 *(45 دولارًا أمريكيًا عبر باي بال)*
 
-[💳 ادفع لباقة 4 جلسات عبر باي بال](https://www.paypal.com/ncp/payment/FLBHU7XWWYRUS)
+[💳 اشترِ جلسة ساعة كاملة عبر باي بال](https://www.paypal.com/ncp/payment/5P45YEWUGADP2)
+
+*(90 دولارًا أمريكيًا عبر باي بال)*
+
+[💳 اشترِ باقة 4 جلسات عبر باي بال](https://www.paypal.com/ncp/payment/FLBHU7XWWYRUS)
 
 *(320 دولارًا أمريكيًا عبر باي بال — 4 جلسات لمدة ساعة، 80 دولارًا للجلسة)*
 
-[💳 ادفع لبرنامج الفصل الدراسي عبر باي بال](https://www.paypal.com/ncp/payment/VFAKXD7FNFQ9W)
+[💳 اشترِ برنامج الفصل الدراسي عبر باي بال](https://www.paypal.com/ncp/payment/VFAKXD7FNFQ9W)
 
 *(600 دولار أمريكي عبر باي بال — 8 جلسات لمدة ساعة على مدى 10–12 أسبوعًا، 75 دولارًا للجلسة)*
 
